@@ -1,13 +1,12 @@
-# ORB-SLAM3-STEREO-FIXED
+# ORB-SLAM3 Ubuntu 24.04
 
 This repository is a modified version of [ORB_SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3)  
 
 --- 
 
 ## Modification
-- Succesfully tested in **Ubuntu 20.04** and **ROS2 Foxy**(with OpenCV 4.2.0)
-- Update from C++11 to C++14
-- Fixed unexpected <span style="color:red">error</span> when start **STEREO** mode with **Rectified** camera type  
+- Succesfully tested in **Ubuntu 24.04**
+- Reference: https://hackmd.io/@dennis40816/rJqjMi6tJe
 
 ## How to build
 Clone the repository:
